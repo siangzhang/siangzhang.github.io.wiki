@@ -1,22 +1,18 @@
-<table id="table6" border="0" width="90%">
-    <tbody>
-        <tr>
-            <td>
-            <table id="table83" border="0" width="80%">
-                <tbody>
-                    <tr>
-                        <td valign="top" width="8%" align="left"><font color="#5b5b5b" face="Georgia"><span class="year">2009</span></font></td>
-                        <td><font color="#6699cc" face="Georgia"><span class="honor"><a href="http://news.tsinghua.edu.cn/publish/news/4205/2011/20110225232353546846979/20110225232353546846979_.html"><span style="color: rgb(148,164,254)">The Grand Prize</span></a><span style="color: rgb(91,91,91)"> of The 11th &quot;Challenge Cup&quot; National Contest of College Students' Scientific and Technological work (See&nbsp;<a href="http://mathmu.cn/">http://mathmu.cn/</a>)</span><u><br />
-                        </u></span></font></td>
-                    </tr>
-                    <tr>
-                        <td valign="top" width="8%" align="left"><font color="#5b5b5b" face="Georgia"><span class="year">2010</span></font></td>
-                        <td><font color="#6699cc" face="Georgia"><span class="honor"><a href="http://news.tsinghua.edu.cn/publish/news/4205/2011/20110225232541875190560/20110225232541875190560_.html"><span style="color: rgb(148,164,254)">The Grand Prize</span></a><span style="color: rgb(91,91,91)"> of The 7th &quot;Challenge Cup&quot; National Contest of College Students' Business Plan (See&nbsp;<a href="http://mathmu.com/">http://mathmu.com/</a>)</span><u><br />
-                        </u></span></font></td>
-                    </tr>
-                </tbody>
-            </table>
-            </td>
-        </tr>
-    </tbody>
-</table>
+| | | | |
+| --- | :---: | --- | --- |
+| 2014 | 一等奖 | 清华之友——百度学者奖学金 | |
+| 2013 | 特等奖 | 清华之友——腾讯创新奖学金 | 学业综合一等 |
+| 2011 | 一等奖 | 清华大学科技单项奖学金 | |
+| 2010 | 科创之星 | 第三届清华大学” 科创之星” 评比大赛 | |
+| 2010 | 一等奖 | 清华大学科技单项奖学金 | |
+| 2010 | 银奖 | 世界华人数学家大会新世界数学奖 |《计算机代数系统的数学原理》 |
+| 2010 | 金奖(最佳展示团队) | 第七届“挑战杯”中国大学生创业计划大赛 | maTHmU 科学计算引擎, 主要作者, 负责公司运营 |
+| 2010 | 金奖 | 第五届首都“挑战杯”大学生创业计划大赛 | maTHmU 科学计算引擎 |
+| 2010 | 金奖 | 清华大学“昆山杯”大学生创业计划大赛 | maTHmU 科学计算引擎 |
+| 2009 | 科创之星 | 第二届清华大学” 科创之星” 评比大赛 | |
+| 2009 | 一等奖 | 清华大学科技单项奖学金 | |
+| 2009 | 特等奖(第一名) | 第十一届“挑战杯”全国大学生课外学术科技作品大赛 | 计算机代数系统 maTHμ, 主要作者, 负责程序开发 |
+| 2009 | 特等奖 | 第五届首都“挑战杯”大学生课外科技活动竞赛 | 计算机代数系统 maTHμ |
+| 2009 | 特等奖 | 第二十七届清华大学“挑战杯”大学生课外科技活动竞赛 | 计算机代数系统 maTHμ |
+| 2007 | 一等奖 | 清华大学” 黄奕聪伉俪” 奖学金 | 学业综合一等 |
+| 2007 | 二等奖 | 第一届清华大学数学基础大赛 | |

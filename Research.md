@@ -1,27 +1,17 @@
 ## Research Interests
 
-* Quantum Computing
+* Quantum Simulation and Computation
 * Computer Algebra System
 * 3D Printing
 
-## Education Background
+## Academic Events
 
-<table id="table4" border="0" width="90%">
-    <tbody>
-        <tr>
-            <td><font color="#5b5b5b" face="Georgia">Tsinghua University, B.S., School of Sciences (Mathematics), <a href="http://math.tsinghua.edu.cn/"><span style="color: rgb(148,164,254)">Department of Mathematical Sciences</span></a>, 2010.<br />
-            </font></td>
-        </tr>
-        <tr>
-            <td><font color="#5b5b5b" face="Georgia">Tsinghua University</font><font color="#5b5b5b" face="Georgia">, Ph.D. student, Computer Science,&nbsp;<a href="http://castu.tsinghua.edu.cn/"><span style="color: rgb(148, 164, 254);">Center for Advanced Study</span></a>(Advisor,&nbsp;<a href="http://iiis.tsinghua.edu.cn/yao/"><span style="color: rgb(148, 164, 254);">Prof. Andrew C. Yao</span></a>), 2012.</font></td>
-        </tr>
-        <tr>
-            <td><font color="#5b5b5b" face="Georgia">Tsinghua University</font><font color="#5b5b5b" face="Georgia">, Ph.D. student, Computer Science,&nbsp;<a href="http://cqi.tsinghua.edu.cn/"><span style="color: rgb(148, 164, 254);">Center for Quantum Information</span></a>(Advisor,&nbsp;<a href="http://iiis.tsinghua.edu.cn/yao/"><span style="color: rgb(148, 164, 254);">Prof. Andrew C. Yao</span></a></font><span style="color: rgb(91, 91, 91); font-family: Georgia;">), 2013.<font /></td>
-        </tr>
-        <tr>
-            <td><font color="#5b5b5b" face="Georgia">Tsinghua University</font><font color="#5b5b5b" face="Georgia">, Ph.D. student, Physics,&nbsp;<a href="http://cqi.tsinghua.edu.cn/"><span style="color: rgb(148, 164, 254);">Center for Quantum Information</span></a>(Advisor,&nbsp;</font><a href="http://iiis.tsinghua.edu.cn/kihwan/" style="font-family: Georgia;"><span style="color: rgb(148, 164, 254);">Prof. Kihwan Kim</span></a><span style="color: rgb(91, 91, 91); font-family: Georgia;">).</span></td>
-        </tr>
-    </tbody>
-</table>
-
-##Work Experiences
+| | | | | |
+| --- | :---: | --- | --- | --- |
+| 2015 | [CPS](http://cps2015jlu.cpsjournals.cn/CN/column/column2.shtml) | Changchun, Jilin | Implementation of Symmetry Operations and Quantum Field Theories with a Trapped Ion Quantum Simulator | Invited Talk |
+| 2015 | Zhejiang University | Hangzhou, Zhejiang | Superconducting Quantum Circuit Group of [Prof. Haohua Wang](http://physics.zju.edu.cn/chinese/redir.php?catalog_id=4112&object_id=4250) | |
+| 2015 | [Quantum Simulations](http://benasque.org/2015qs/) | Benasque, Spain | Quantum Simulation of Symmetry Operations and Quantum Field Theory with a Trapped Ion System | Invited Talk |
+| 2014 | DAMOP | Madison, Wisconsin | Quantum Simulation of the Majorana Equation with a Trapped Ion | |
+| 2014 | National University of Defense Technology | Changsha, Hunan | Quantum Contextuality and Quantum Simulation of the Majorana Equation with a Single Trapped Ion | |
+| 2013 | DAMOP | Quebec City, Canada | State-Independent Experimental Test of Quantum Contextuality with a Single Trapped Ion | Focus Talk |
+| 2012 | DAMOP | Orange County, California | Quantum Information Processing Between Different Atomic Ions | |
