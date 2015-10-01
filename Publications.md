@@ -1,5 +1,5 @@
-| | | | |
-| --- | --- | --- | --- |
+| Authors | Title | Journal / Press | Date |
+| :---: | :---: | :---: | :---: |
 | **Xiang Zhang**, Yangchao Shen, Junhua Zhang, Jorge Casanova, Lucas Lamata, Enrique Solano, Man-Hong Yung, Jing-Ning Zhang, and Kihwan Kim | Time reversal and charge conjugation in an embedding quantum simulator | Nature Communications 6, 7917 | Aug 2015 |
 | Yangchao Shen, **Xiang Zhang**, Shuaining Zhang, Jing-Ning Zhang, Man-Hong Yung, and Kihwan Kim | Quantum implementation of unitary coupled cluster for simulating molecular electronic structure | arXiv:1506.00443 | 2015 |
 | Junhua Zhang, Jingning Zhang, **Xiang Zhang**, and Kihwan Kim | Realization of geometric landau-zener-stückelberg interferometry | Phys. Rev. A, 89:013608 | Jan 2014 |
