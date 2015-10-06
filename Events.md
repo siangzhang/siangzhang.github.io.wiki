@@ -1,6 +1,4 @@
-## Academic Events
-
-| Year | Conference / Place | City | Title | Detail |
+| Year | Conference / Place | City | Title / Group | Detail |
 | :---: | :---: | :---: | :---: | :---: |
 | 2015 | [CPS](http://cps2015jlu.cpsjournals.cn/CN/column/column2.shtml){:target="_blank"} | Changchun, Jilin | Implementation of Symmetry Operations and Quantum Field Theories with a Trapped Ion Quantum Simulator | Invited Talk |
 | 2015 | Zhejiang University | Hangzhou, Zhejiang | Superconducting Quantum Circuit Group of [Prof. Haohua Wang](http://physics.zju.edu.cn/chinese/redir.php?catalog_id=4112&object_id=4250){:target="_blank"} | |
