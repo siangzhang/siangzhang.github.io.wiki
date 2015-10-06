@@ -1,5 +1,6 @@
 | Year | Journal / Press | Title | Authors |
 | :---: | :---: | :---: | :---: |
+| 2015 | PhD Thesis | [Quantum Computation and Simulation with Trapped Ions](/publications/phd-thesis) | **Xiang Zhang** <br/> Thesis Supervisor: Kihwan Kim |
 | 2015 | [Nature Communications 6, 7917](http://www.nature.com/ncomms/2015/150804/ncomms8917/full/ncomms8917.html){:target="_blank"} | [Time reversal and charge conjugation in an embedding quantum simulator](/publications/time-reversal-and-charge-conjugation-in-an-embedding-quantum-simulator) | **Xiang Zhang**, Yangchao Shen, Junhua Zhang, Jorge Casanova, Lucas Lamata, Enrique Solano, Man-Hong Yung, Jing-Ning Zhang, and Kihwan Kim |
 | 2015 | [arXiv:1506.00443](http://arxiv.org/abs/1506.00443){:target="_blank"} | Quantum implementation of unitary coupled cluster for simulating molecular electronic structure | Yangchao Shen, **Xiang Zhang**, Shuaining Zhang, Jing-Ning Zhang, Man-Hong Yung, and Kihwan Kim |
 | 2014 | [Phys. Rev. A, 89:013608](http://journals.aps.org/pra/abstract/10.1103/PhysRevA.89.013608){:target="_blank"} | Realization of geometric landau-zener-stückelberg interferometry | Junhua Zhang, Jingning Zhang, **Xiang Zhang**, and Kihwan Kim |
