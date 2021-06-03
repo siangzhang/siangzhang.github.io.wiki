@@ -1,7 +1,7 @@
 ## Lab-Related
 
 * [CQI](http://cqi.tsinghua.edu.cn){:target="_blank"}
-* [IonTrap.Net](http://iontrap.net){:target="_blank"}
+* [IonTrap.Net](https://iontrapnet.github.io){:target="_blank"}
 
 ## World Wide Ion Trap Groups
 
